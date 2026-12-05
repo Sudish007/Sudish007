@@ -16,10 +16,10 @@ Each product below is checked by this repository's own GitHub Action on every re
 <!-- card:products:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/products-dark.svg">
-  <img src="assets/cards/products-light.svg" alt="Live products, checked 04 Dec 2026, 09:05 IST from GitHub Actions: 6 of 6 reachable. KaatDo HTTP 200 in 1,267 ms; RishtaPatra HTTP 200 in 97 ms; BhojVerse HTTP 200 in 264 ms; Telusa HTTP 200 in 57 ms; Sri Sai Hospital HTTP 200 in 62 ms; Saubhagya Clinic HTTP 200 in 3,127 ms." width="100%">
+  <img src="assets/cards/products-light.svg" alt="Live products, checked 05 Dec 2026, 16:41 IST from GitHub Actions: 6 of 6 reachable. KaatDo HTTP 200 in 1,179 ms; RishtaPatra HTTP 200 in 87 ms; BhojVerse HTTP 200 in 38 ms; Telusa HTTP 200 in 44 ms; Sri Sai Hospital HTTP 200 in 51 ms; Saubhagya Clinic HTTP 200 in 2,929 ms." width="100%">
 </picture>
 
-Checked 04 Dec 2026, 09:05 IST from GitHub Actions: 6 of 6 product sites reachable.[^probe]
+Checked 05 Dec 2026, 16:41 IST from GitHub Actions: 6 of 6 product sites reachable.[^probe]
 <!-- card:products:end -->
 
 - **KaatDo** (Live). The kill switch for Indian F&O traders: a server-side risk engine that cancels every order, flattens every position and locks the day the moment your rules break. Fyers, Upstox, Zerodha, Angel One, Dhan, Groww. Stack: FastAPI, Python, Broker APIs, Vanilla JS, OCI. [kaatdo.com](https://kaatdo.com)
@@ -67,10 +67,10 @@ Two systems that run on GitHub Actions and publish their own data files; the car
 <!-- card:ahead:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/ahead-dark.svg">
-  <img src="assets/cards/ahead-light.svg" alt="Ahead, data generated 03 Dec 2026, 11:43 IST: 1,031 items from 64 sources (41 ok, 22 empty, 1 failed). Brief of 2026-12-03: 15 entries, 4 min read. Top entry: Anthropic &amp; OpenAI should release their secret internal…." width="100%">
+  <img src="assets/cards/ahead-light.svg" alt="Ahead, data generated 05 Dec 2026, 11:28 IST: 1,236 items from 64 sources (41 ok, 22 empty, 1 failed). Brief of 2026-12-05: 15 entries, 4 min read. Top entry: Agentic Geometric Perception." width="100%">
 </picture>
 
-Ahead data generated 03 Dec 2026, 11:43 IST: 1,031 items, 41 of 64 sources ok; brief of 2026-12-03, 15 entries.[^systems]
+Ahead data generated 05 Dec 2026, 11:28 IST: 1,236 items, 41 of 64 sources ok; brief of 2026-12-05, 15 entries.[^systems]
 <!-- card:ahead:end -->
 
 **[Startup Radar](https://github.com/Sudish007/startup-radar)** — an aggregator for new startups: product launches, funding news and accelerator batches from public feeds and APIs, in one searchable, filterable page. Scheduled hourly on GitHub Actions; GitHub runs it a few times a day in practice, and the page shows its real generation time. [Live](https://sudish007.github.io/startup-radar)
@@ -78,10 +78,10 @@ Ahead data generated 03 Dec 2026, 11:43 IST: 1,031 items, 41 of 64 sources ok; b
 <!-- card:radar:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/radar-dark.svg">
-  <img src="assets/cards/radar-light.svg" alt="Startup Radar, data generated 03 Dec 2026, 18:54 IST: 3,727 items in the 90-day feed, 160 in the last 24 hours, 1,254 in the last 7 days; 17 of 19 enabled sources ok on their last run; not ok: crunchbase_news: HTTP 403 for…." width="100%">
+  <img src="assets/cards/radar-light.svg" alt="Startup Radar, data generated 05 Dec 2026, 14:33 IST: 3,604 items in the 90-day feed, 155 in the last 24 hours, 1,284 in the last 7 days; 18 of 19 enabled sources ok on their last run; not ok: tech_eu: HTTP 403 for https://tech.eu/feed/." width="100%">
 </picture>
 
-Startup Radar data generated 03 Dec 2026, 18:54 IST: 3,727 items in the 90-day feed, 17 of 19 sources ok.[^systems]
+Startup Radar data generated 05 Dec 2026, 14:33 IST: 3,604 items in the 90-day feed, 18 of 19 sources ok.[^systems]
 <!-- card:radar:end -->
 
 Also:
@@ -96,10 +96,10 @@ Also:
 <!-- card:calendar:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/calendar-dark.svg">
-  <img src="assets/cards/calendar-light.svg" alt="GitHub contributions from 2025-12-04 to 2026-12-04: 658 total, 56 days with at least one contribution. Refreshed 04 Dec 2026, 09:05 IST." width="100%">
+  <img src="assets/cards/calendar-light.svg" alt="GitHub contributions from 2025-12-05 to 2026-12-05: 658 total, 56 days with at least one contribution. Refreshed 05 Dec 2026, 16:41 IST." width="100%">
 </picture>
 
-658 contributions between 2025-12-04 and 2026-12-04, 56 active days; refreshed 04 Dec 2026, 09:05 IST.[^calendar]
+658 contributions between 2025-12-05 and 2026-12-05, 56 active days; refreshed 05 Dec 2026, 16:41 IST.[^calendar]
 <!-- card:calendar:end -->
 
 ## Toolkit
