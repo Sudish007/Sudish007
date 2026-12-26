@@ -16,10 +16,10 @@ Each product below is checked by this repository's own GitHub Action on every re
 <!-- card:products:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/products-dark.svg">
-  <img src="assets/cards/products-light.svg" alt="Live products, checked 25 Dec 2026, 15:00 IST from GitHub Actions: 6 of 6 reachable. KaatDo HTTP 200 in 1,353 ms; RishtaPatra HTTP 200 in 97 ms; BhojVerse HTTP 200 in 180 ms; Telusa HTTP 200 in 133 ms; Sri Sai Hospital HTTP 200 in 66 ms; Saubhagya Clinic HTTP 200 in 3,057 ms." width="100%">
+  <img src="assets/cards/products-light.svg" alt="Live products, checked 26 Dec 2026, 14:34 IST from GitHub Actions: 6 of 6 reachable. KaatDo HTTP 200 in 1,222 ms; RishtaPatra HTTP 200 in 149 ms; BhojVerse HTTP 200 in 106 ms; Telusa HTTP 200 in 95 ms; Sri Sai Hospital HTTP 200 in 122 ms; Saubhagya Clinic HTTP 200 in 3,062 ms." width="100%">
 </picture>
 
-Checked 25 Dec 2026, 15:00 IST from GitHub Actions: 6 of 6 product sites reachable.[^probe]
+Checked 26 Dec 2026, 14:34 IST from GitHub Actions: 6 of 6 product sites reachable.[^probe]
 <!-- card:products:end -->
 
 - **KaatDo** (Live). The kill switch for Indian F&O traders: a server-side risk engine that cancels every order, flattens every position and locks the day the moment your rules break. Fyers, Upstox, Zerodha, Angel One, Dhan, Groww. Stack: FastAPI, Python, Broker APIs, Vanilla JS, OCI. [kaatdo.com](https://kaatdo.com)
@@ -67,10 +67,10 @@ Two systems that run on GitHub Actions and publish their own data files; the car
 <!-- card:ahead:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/ahead-dark.svg">
-  <img src="assets/cards/ahead-light.svg" alt="Ahead, data generated 25 Dec 2026, 10:07 IST: 1,356 items from 64 sources (41 ok, 22 empty, 1 failed). Brief of 2026-12-25: 13 entries, 4 min read. Top entry: ReSink: Why Retaining Recurrent State Breaks Attention…." width="100%">
+  <img src="assets/cards/ahead-light.svg" alt="Ahead, data generated 26 Dec 2026, 10:04 IST: 1,353 items from 64 sources (39 ok, 24 empty, 1 failed). Brief of 2026-12-26: 13 entries, 3 min read. Top entry: Anthropic employee confirms Opus 5.6&#x27;s paranoia about…." width="100%">
 </picture>
 
-Ahead data generated 25 Dec 2026, 10:07 IST: 1,356 items, 41 of 64 sources ok; brief of 2026-12-25, 13 entries.[^systems]
+Ahead data generated 26 Dec 2026, 10:04 IST: 1,353 items, 39 of 64 sources ok; brief of 2026-12-26, 13 entries.[^systems]
 <!-- card:ahead:end -->
 
 **[Startup Radar](https://github.com/Sudish007/startup-radar)** — an aggregator for new startups: product launches, funding news and accelerator batches from public feeds and APIs, in one searchable, filterable page. Scheduled hourly on GitHub Actions; GitHub runs it a few times a day in practice, and the page shows its real generation time. [Live](https://sudish007.github.io/startup-radar)
@@ -96,10 +96,10 @@ Also:
 <!-- card:calendar:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/calendar-dark.svg">
-  <img src="assets/cards/calendar-light.svg" alt="GitHub contributions from 2025-12-25 to 2026-12-25: 724 total, 64 days with at least one contribution. Refreshed 25 Dec 2026, 15:00 IST." width="100%">
+  <img src="assets/cards/calendar-light.svg" alt="GitHub contributions from 2025-12-26 to 2026-12-26: 724 total, 64 days with at least one contribution. Refreshed 26 Dec 2026, 14:34 IST." width="100%">
 </picture>
 
-724 contributions between 2025-12-25 and 2026-12-25, 64 active days; refreshed 25 Dec 2026, 15:00 IST.[^calendar]
+724 contributions between 2025-12-26 and 2026-12-26, 64 active days; refreshed 26 Dec 2026, 14:34 IST.[^calendar]
 <!-- card:calendar:end -->
 
 ## Toolkit
