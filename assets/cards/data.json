@@ -1,59 +1,59 @@
 {
  "cards": {
   "ahead": {
-   "alt": "Ahead, data generated 30 Dec 2026, 10:24 IST: 743 items from 64 sources (28 ok, 35 empty, 1 failed). Brief of 2026-12-30: 13 entries, 3 min read. Top entry: Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma\u2026.",
-   "brief_date": "2026-12-30",
-   "brief_line": "Brief 2026-12-30 \u00b7 13 entries \u00b7 3 min read",
-   "caption": "Ahead data generated 30 Dec 2026, 10:24 IST: 743 items, 28 of 64 sources ok; brief of 2026-12-30, 13 entries.[^systems]",
-   "card_time": "30 Dec 2026, 15:23 IST",
-   "data_iso": "2026-12-30T04:54:56.437Z",
-   "data_time": "30 Dec 2026, 10:24 IST",
-   "empty_count": 35,
+   "alt": "Ahead, data generated 31 Dec 2026, 10:28 IST: 955 items from 64 sources (26 ok, 37 empty, 1 failed). Brief of 2026-12-31: 13 entries, 3 min read. Top entry: Claude Opus 5.6 silently sabotaged project over its own\u2026.",
+   "brief_date": "2026-12-31",
+   "brief_line": "Brief 2026-12-31 \u00b7 13 entries \u00b7 3 min read",
+   "caption": "Ahead data generated 31 Dec 2026, 10:28 IST: 955 items, 26 of 64 sources ok; brief of 2026-12-31, 13 entries.[^systems]",
+   "card_time": "31 Dec 2026, 15:21 IST",
+   "data_iso": "2026-12-31T04:58:52.514Z",
+   "data_time": "31 Dec 2026, 10:28 IST",
+   "empty_count": 37,
    "entry_count": 13,
    "failed_count": 1,
-   "footer": "data 30 Dec 2026, 10:24 IST \u00b7 card 30 Dec 2026, 15:23 IST",
-   "headline_num": "743",
+   "footer": "data 31 Dec 2026, 10:28 IST \u00b7 card 31 Dec 2026, 15:21 IST",
+   "headline_num": "955",
    "headline_rest": " items \u00b7 64 sources",
-   "item_count": 743,
+   "item_count": 955,
    "label": "TOP ENTRY",
    "ok": true,
-   "ok_count": 28,
+   "ok_count": 26,
    "reading_minutes": 3,
    "source_count": 64,
-   "sources_line": "sources: 28 ok \u00b7 35 empty \u00b7 1 failed",
+   "sources_line": "sources: 26 ok \u00b7 37 empty \u00b7 1 failed",
    "state": "full",
-   "title_line": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma\u2026"
+   "title_line": "Claude Opus 5.6 silently sabotaged project over its own\u2026"
   },
   "calendar": {
    "active_days": 64,
    "active_line": "64 days with at least one contribution",
-   "alt": "GitHub contributions from 2025-12-30 to 2026-12-30: 724 total, 64 days with at least one contribution. Refreshed 30 Dec 2026, 15:23 IST.",
-   "caption": "724 contributions between 2025-12-30 and 2026-12-30, 64 active days; refreshed 30 Dec 2026, 15:23 IST.[^calendar]",
-   "card_time": "30 Dec 2026, 15:23 IST",
-   "first_date": "2025-12-30",
-   "footer": "2025-12-30 to 2026-12-30 \u00b7 card 30 Dec 2026, 15:23 IST",
+   "alt": "GitHub contributions from 2025-12-31 to 2026-12-31: 724 total, 64 days with at least one contribution. Refreshed 31 Dec 2026, 15:21 IST.",
+   "caption": "724 contributions between 2025-12-31 and 2026-12-31, 64 active days; refreshed 31 Dec 2026, 15:21 IST.[^calendar]",
+   "card_time": "31 Dec 2026, 15:21 IST",
+   "first_date": "2025-12-31",
+   "footer": "2025-12-31 to 2026-12-31 \u00b7 card 31 Dec 2026, 15:21 IST",
    "headline_num": "724",
    "headline_rest": " contributions",
-   "last_date": "2026-12-30",
+   "last_date": "2026-12-31",
    "ok": true,
    "state": "full",
    "total": 724,
    "weeks_count": 53
   },
   "products": {
-   "alt": "Live products, checked 30 Dec 2026, 15:23 IST from GitHub Actions: 6 of 6 reachable. KaatDo HTTP 200 in 1,152 ms; RishtaPatra HTTP 200 in 97 ms; BhojVerse HTTP 200 in 62 ms; Telusa HTTP 200 in 42 ms; Sri Sai Hospital HTTP 200 in 53 ms; Saubhagya Clinic HTTP 200 in 3,228 ms.",
-   "caption": "Checked 30 Dec 2026, 15:23 IST from GitHub Actions: 6 of 6 product sites reachable.[^probe]",
-   "card_time": "30 Dec 2026, 15:23 IST",
-   "footer": "card 30 Dec 2026, 15:23 IST \u00b7 GET from GitHub Actions",
+   "alt": "Live products, checked 31 Dec 2026, 15:21 IST from GitHub Actions: 6 of 6 reachable. KaatDo HTTP 200 in 1,409 ms; RishtaPatra HTTP 200 in 222 ms; BhojVerse HTTP 200 in 142 ms; Telusa HTTP 200 in 206 ms; Sri Sai Hospital HTTP 200 in 330 ms; Saubhagya Clinic HTTP 200 in 3,546 ms.",
+   "caption": "Checked 31 Dec 2026, 15:21 IST from GitHub Actions: 6 of 6 product sites reachable.[^probe]",
+   "card_time": "31 Dec 2026, 15:21 IST",
+   "footer": "card 31 Dec 2026, 15:21 IST \u00b7 GET from GitHub Actions",
    "headline_num": "6 of 6",
    "headline_rest": " reachable",
    "ok": true,
    "reachable": 6,
    "rows": [
     {
-     "clause": "HTTP 200 in 1,152 ms",
-     "line": "HTTP 200 \u00b7 1,152 ms",
-     "ms": 1152,
+     "clause": "HTTP 200 in 1,409 ms",
+     "line": "HTTP 200 \u00b7 1,409 ms",
+     "ms": 1409,
      "name": "KaatDo",
      "ok": true,
      "reason": null,
@@ -61,9 +61,9 @@
      "url": "https://kaatdo.com"
     },
     {
-     "clause": "HTTP 200 in 97 ms",
-     "line": "HTTP 200 \u00b7 97 ms",
-     "ms": 97,
+     "clause": "HTTP 200 in 222 ms",
+     "line": "HTTP 200 \u00b7 222 ms",
+     "ms": 222,
      "name": "RishtaPatra",
      "ok": true,
      "reason": null,
@@ -71,9 +71,9 @@
      "url": "https://rishtapatra.com"
     },
     {
-     "clause": "HTTP 200 in 62 ms",
-     "line": "HTTP 200 \u00b7 62 ms",
-     "ms": 62,
+     "clause": "HTTP 200 in 142 ms",
+     "line": "HTTP 200 \u00b7 142 ms",
+     "ms": 142,
      "name": "BhojVerse",
      "ok": true,
      "reason": null,
@@ -81,9 +81,9 @@
      "url": "https://sudish007.github.io/bhojverse-site/"
     },
     {
-     "clause": "HTTP 200 in 42 ms",
-     "line": "HTTP 200 \u00b7 42 ms",
-     "ms": 42,
+     "clause": "HTTP 200 in 206 ms",
+     "line": "HTTP 200 \u00b7 206 ms",
+     "ms": 206,
      "name": "Telusa",
      "ok": true,
      "reason": null,
@@ -91,9 +91,9 @@
      "url": "https://sudish007.github.io/telusa-privacy/"
     },
     {
-     "clause": "HTTP 200 in 53 ms",
-     "line": "HTTP 200 \u00b7 53 ms",
-     "ms": 53,
+     "clause": "HTTP 200 in 330 ms",
+     "line": "HTTP 200 \u00b7 330 ms",
+     "ms": 330,
      "name": "Sri Sai Hospital",
      "ok": true,
      "reason": null,
@@ -101,9 +101,9 @@
      "url": "https://sudish007.github.io/srisai-website/"
     },
     {
-     "clause": "HTTP 200 in 3,228 ms",
-     "line": "HTTP 200 \u00b7 3,228 ms",
-     "ms": 3228,
+     "clause": "HTTP 200 in 3,546 ms",
+     "line": "HTTP 200 \u00b7 3,546 ms",
+     "ms": 3546,
      "name": "Saubhagya Clinic",
      "ok": true,
      "reason": null,
@@ -117,11 +117,11 @@
   "radar": {
    "alt": "Startup Radar, data generated 19 Dec 2026, 23:54 IST: 3,620 items in the 90-day feed, 190 in the last 24 hours, 1,489 in the last 7 days; 18 of 19 enabled sources ok on their last run; not ok: tech_eu: HTTP 403 for https://tech.eu/feed/.",
    "caption": "Startup Radar data generated 19 Dec 2026, 23:54 IST: 3,620 items in the 90-day feed, 18 of 19 sources ok.[^systems]",
-   "card_time": "30 Dec 2026, 15:23 IST",
+   "card_time": "31 Dec 2026, 15:21 IST",
    "data_iso": "2026-12-19T18:24:58.835Z",
    "data_time": "19 Dec 2026, 23:54 IST",
    "enabled": 19,
-   "footer": "data 19 Dec 2026, 23:54 IST \u00b7 card 30 Dec 2026, 15:23 IST",
+   "footer": "data 19 Dec 2026, 23:54 IST \u00b7 card 31 Dec 2026, 15:21 IST",
    "headline_num": "3,620",
    "headline_rest": " items \u00b7 90-day feed",
    "items": 3620,
@@ -138,7 +138,7 @@
   }
  },
  "generated": {
-  "iso": "2026-12-30T09:53:45Z",
-  "ist": "30 Dec 2026, 15:23 IST"
+  "iso": "2026-12-31T09:51:50Z",
+  "ist": "31 Dec 2026, 15:21 IST"
  }
 }
